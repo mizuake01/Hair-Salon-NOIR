@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACCESS | Hair Salon NOIR</title>
+    <meta name="description" content="Hair Salon NOIRへのアクセス情報。東京メトロ表参道駅A2出口より徒歩3分。皆様のご来店を心よりお待ちしております。">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Access Page Specific Styles */
+        .page-hero {
+            height: 40vh;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .page-hero h1 {
+            position: relative;
+            z-index: 1;
+            color: #fff;
+            font-family: var(--font-en);
+            font-size: 4rem;
+            letter-spacing: 0.2em;
+        }
+
+        .access-table-container {
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .access-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .access-table th,
+        .access-table td {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+        }
+
+        .access-table th {
+            width: 30%;
+            background: var(--color-sub);
+            font-weight: normal;
+            color: var(--color-main);
+        }
+
+        .map-section {
+            height: 400px;
+            margin-bottom: 80px;
+            background: #eee;
+        }
+
+        .route-steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .step-item {
+            text-align: center;
+        }
+
+        .step-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+            margin-bottom: 15px;
+        }
+
+        .step-num {
+            display: inline-block;
+            background: var(--color-accent);
+            color: #fff;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            font-family: var(--font-en);
+        }
+
+        @media (max-width: 768px) {
+
+            .access-table th,
+            .access-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .access-table th {
+                border-bottom: none;
+                padding-bottom: 5px;
+            }
+
+            .route-steps {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">NOIR</a>
+        </div>
+        <nav class="nav-pc">
+            <a href="concept.html">CONCEPT</a>
+            <a href="menu.html">MENU</a>
+            <a href="stylist.html">STYLIST</a>
+            <a href="gallery.html">CATALOG</a>
+            <a href="access.html">ACCESS</a>
+            <a href="https://beauty.hotpepper.jp/" target="_blank" class="header-btn">RESERVE</a>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="nav-mobile">
+        <a href="index.html">TOP</a>
+        <a href="concept.html">CONCEPT</a>
+        <a href="menu.html">MENU</a>
+        <a href="stylist.html">STYLIST</a>
+        <a href="gallery.html">CATALOG</a>
+        <a href="access.html">ACCESS</a>
+        <a href="https://beauty.hotpepper.jp/" target="_blank">RESERVE</a>
+    </div>
+
+    <!-- Page Hero -->
+    <div class="page-hero" style="background-image: url('assets/images/omotesando_city_view_1770641183971.png');">
+        <h1>ACCESS</h1>
+    </div>
+
+    <section class="section">
+        <div class="section-head fade-in">
+            <span class="en-title">INFORMATION</span>
+            <span class="ja-subtitle">サロン情報</span>
+        </div>
+
+        <div class="access-table-container fade-in">
+            <table class="access-table">
+                <tr>
+                    <th>サロン名</th>
+                    <td>Hair Salon NOIR（ヘアサロン ノワール）</td>
+                </tr>
+                <tr>
+                    <th>住所</th>
+                    <td>〒150-0001 東京都渋谷区神宮前4-26-21 NOIRビル2F</td>
+                </tr>
+                <tr>
+                    <th>電話番号</th>
+                    <td><a href="tel:03-6434-1234">03-6434-1234</a></td>
+                </tr>
+                <tr>
+                    <th>営業時間</th>
+                    <td>平日 10:00〜20:00 / 土日祝 9:00〜19:00</td>
+                </tr>
+                <tr>
+                    <th>定休日</th>
+                    <td>毎週火曜日 / 第3月曜日</td>
+                </tr>
+                <tr>
+                    <th>座席数</th>
+                    <td>5席（半個室3席・フルフラットシャンプー台2台）</td>
+                </tr>
+                <tr>
+                    <th>お支払い</th>
+                    <td>現金 / クレジットカード / 交通系IC / PayPay</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="map-section fade-in">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7479754700007!2d139.70817927653606!3d35.665768230239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ca4732c5295%3A0x6b8109d436a938c8!2z6KGo5Yta6YGT6aeF!5e0!3m2!1sja!2sjp!4v1707471234567!5m2!1sja!2sjp"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <div class="section-head fade-in">
+            <span class="en-title">ROOT GUIDE</span>
+            <span class="ja-subtitle">駅からのアクセス</span>
+        </div>
+
+        <div class="route-steps fade-in">
+            <div class="step-item">
+                <div class="step-num">1</div>
+                <img src="assets/images/omotesando_station_a2_exit_1770641105142.png" alt="表参道駅" class="step-img">
+                <p>東京メトロ「表参道駅」A2出口を出て、右に進みます。<br>（Apple Store方面）</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <img src="assets/images/omotesando_street_corner_1770640984655.png" alt="交差点" class="step-img">
+                <p>1つ目の信号（伊藤病院の角）を左折します。</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <img src="assets/images/noir_building_exterior_1770641123010.png" alt="ビル外観" class="step-img">
+                <p>50mほど直進すると右手に見えるコンクリート打ちっぱなしのビルの2Fです。</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">NOIR</div>
+        <div class="footer-info">
+            <p>〒150-0001 東京都渋谷区神宮前4-26-21 NOIRビル2F</p>
+            <p>TEL: 03-6434-1234</p>
+            <p>平日 10:00〜20:00 / 土日祝 9:00〜19:00</p>
+        </div>
+        <div class="footer-sns">
+            <a href="#">Instagram</a>
+            <a href="#">LINE</a>
+            <a href="#">HotPepper</a>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Hair Salon NOIR. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <a href="https://beauty.hotpepper.jp/" target="_blank" class="floating-btn">予約する</a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

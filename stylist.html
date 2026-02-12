@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STYLIST | Hair Salon NOIR</title>
+    <meta name="description" content="Hair Salon NOIRのスタイリスト紹介。経験豊富なスタッフが、あなたの髪の悩みを解決し、魅力を引き出すスタイルをご提案します。">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Stylist Page Specific Styles */
+        .page-hero {
+            height: 50vh;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .page-hero h1 {
+            position: relative;
+            z-index: 1;
+            color: #fff;
+            font-family: var(--font-en);
+            font-size: 4rem;
+            letter-spacing: 0.2em;
+        }
+
+        .stylist-detail {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            margin-bottom: 100px;
+        }
+
+        .stylist-detail.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .stylist-img {
+            flex: 1;
+            position: relative;
+        }
+
+        .stylist-img img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--border-radius);
+            box-shadow: 10px 10px 0 var(--color-sub);
+        }
+
+        .stylist-info {
+            flex: 1.2;
+        }
+
+        .stylist-role {
+            font-family: var(--font-en);
+            font-size: 0.9rem;
+            color: #999;
+            letter-spacing: 0.1em;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .stylist-name {
+            font-size: 1.8rem;
+            font-family: var(--font-ja-heading);
+            margin-bottom: 5px;
+        }
+
+        .stylist-name span {
+            font-size: 1rem;
+            font-family: var(--font-en);
+            margin-left: 10px;
+            color: #666;
+        }
+
+        .stylist-message {
+            background: var(--color-sub);
+            padding: 20px;
+            border-radius: 10px;
+            position: relative;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        .stylist-message::before {
+            content: '“';
+            font-family: serif;
+            font-size: 4rem;
+            color: #fff;
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            line-height: 1;
+        }
+
+        .stylist-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stylist-tag {
+            font-size: 0.8rem;
+            padding: 5px 15px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            color: #666;
+        }
+
+        .history {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+
+            .stylist-detail,
+            .stylist-detail.reverse {
+                flex-direction: column;
+                gap: 30px;
+                margin-bottom: 60px;
+            }
+
+            .stylist-img img {
+                box-shadow: 5px 5px 0 var(--color-sub);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">NOIR</a>
+        </div>
+        <nav class="nav-pc">
+            <a href="concept.html">CONCEPT</a>
+            <a href="menu.html">MENU</a>
+            <a href="stylist.html">STYLIST</a>
+            <a href="gallery.html">CATALOG</a>
+            <a href="access.html">ACCESS</a>
+            <a href="https://beauty.hotpepper.jp/" target="_blank" class="header-btn">RESERVE</a>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="nav-mobile">
+        <a href="index.html">TOP</a>
+        <a href="concept.html">CONCEPT</a>
+        <a href="menu.html">MENU</a>
+        <a href="stylist.html">STYLIST</a>
+        <a href="gallery.html">CATALOG</a>
+        <a href="access.html">ACCESS</a>
+        <a href="https://beauty.hotpepper.jp/" target="_blank">RESERVE</a>
+    </div>
+
+    <!-- Page Hero -->
+    <div class="page-hero" style="background-image: url('assets/images/stylist_hero_bg_1770589762843.png');">
+        <h1>STYLIST</h1>
+    </div>
+
+    <section class="section">
+
+        <!-- Stylist 1 -->
+        <div class="stylist-detail fade-in">
+            <div class="stylist-img">
+                <img src="assets/images/owner_misaki_takahashi_1770588433265.png" alt="高橋 美咲">
+            </div>
+            <div class="stylist-info">
+                <span class="stylist-role">Owner Stylist</span>
+                <h2 class="stylist-name">高橋 美咲 <span>Misaki Takahashi</span></h2>
+
+                <div class="stylist-tags">
+                    <span class="stylist-tag">#似合わせカット</span>
+                    <span class="stylist-tag">#大人ハイライト</span>
+                    <span class="stylist-tag">#髪質改善</span>
+                </div>
+
+                <div class="stylist-message">
+                    お客様の"なりたい"を一緒に見つけていきます
+                </div>
+
+                <p class="history">
+                    都内有名サロンで10年の経験を経て独立。<br>
+                    骨格診断を取り入れた似合わせカットが得意。<br>
+                    お客様一人ひとりの髪の悩みと真剣に向き合い、<br>
+                    長期的な視点で美髪を育てるプランをご提案します。
+                </p>
+
+                <a href="https://beauty.hotpepper.jp/" target="_blank" class="btn btn-primary">このスタイリストで予約する</a>
+            </div>
+        </div>
+
+        <!-- Stylist 2 -->
+        <div class="stylist-detail reverse fade-in">
+            <div class="stylist-img">
+                <img src="assets/images/ren_sato_stylist_1770589779024.png" alt="佐藤 蓮">
+            </div>
+            <div class="stylist-info">
+                <span class="stylist-role">Top Stylist</span>
+                <h2 class="stylist-name">佐藤 蓮 <span>Ren Sato</span></h2>
+
+                <div class="stylist-tags">
+                    <span class="stylist-tag">#デザインカラー</span>
+                    <span class="stylist-tag">#韓国風スタイル</span>
+                    <span class="stylist-tag">#メンズカット</span>
+                </div>
+
+                <div class="stylist-message">
+                    "いつもと違う自分"に出会えるスタイルを提案します
+                </div>
+
+                <p class="history">
+                    美容専門学校卒業後、表参道のサロンで8年勤務。<br>
+                    トレンドを取り入れたデザインカラーに定評あり。<br>
+                    あなたの雰囲気に合わせた、少しエッジの効いたスタイルならお任せください。<br>
+                    メンズカットも得意です。
+                </p>
+
+                <a href="https://beauty.hotpepper.jp/" target="_blank" class="btn btn-primary">このスタイリストで予約する</a>
+            </div>
+        </div>
+
+        <!-- Stylist 3 -->
+        <div class="stylist-detail fade-in">
+            <div class="stylist-img">
+                <img src="assets/images/yui_nakamura_stylist_1770589796009.png" alt="中村 結衣">
+            </div>
+            <div class="stylist-info">
+                <span class="stylist-role">Stylist</span>
+                <h2 class="stylist-name">中村 結衣 <span>Yui Nakamura</span></h2>
+
+                <div class="stylist-tags">
+                    <span class="stylist-tag">#ナチュラルスタイル</span>
+                    <span class="stylist-tag">#ヘッドスパ</span>
+                    <span class="stylist-tag">#エイジングケア</span>
+                </div>
+
+                <div class="stylist-message">
+                    髪も心もほっとする時間をお届けします
+                </div>
+
+                <p class="history">
+                    ナチュラル系サロン出身。<br>
+                    アロマ検定1級取得。オーガニック製品の知識が豊富で、髪と頭皮のケアに強い。<br>
+                    リラックスできる空間作りと、柔らかい接客を心がけています。<br>
+                    頭皮のお悩み、お気軽にご相談ください。
+                </p>
+
+                <a href="https://beauty.hotpepper.jp/" target="_blank" class="btn btn-primary">このスタイリストで予約する</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">NOIR</div>
+        <div class="footer-info">
+            <p>〒150-0001 東京都渋谷区神宮前4-26-21 NOIRビル2F</p>
+            <p>TEL: 03-6434-1234</p>
+            <p>平日 10:00〜20:00 / 土日祝 9:00〜19:00</p>
+        </div>
+        <div class="footer-sns">
+            <a href="#">Instagram</a>
+            <a href="#">LINE</a>
+            <a href="#">HotPepper</a>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Hair Salon NOIR. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <a href="https://beauty.hotpepper.jp/" target="_blank" class="floating-btn">予約する</a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAIR CATALOG | Hair Salon NOIR</title>
+    <meta name="description" content="Hair Salon NOIRのヘアカタログ。ショート、ボブ、ロング、カラー、パーマなど、多彩なスタイルをご紹介します。">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Gallery Page Specific Styles */
+        .page-hero {
+            height: 40vh;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .page-hero h1 {
+            position: relative;
+            z-index: 1;
+            color: #fff;
+            font-family: var(--font-en);
+            font-size: 4rem;
+            letter-spacing: 0.2em;
+        }
+
+        .filter-nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .filter-btn {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--color-main);
+            color: #fff;
+            border-color: var(--color-main);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            aspect-ratio: 1 / 1.25;
+            overflow: hidden;
+            display: block;
+            /* for filter */
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: #fff;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-item:hover .gallery-info {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .style-name {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .stylist-name {
+            font-size: 0.8rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">NOIR</a>
+        </div>
+        <nav class="nav-pc">
+            <a href="concept.html">CONCEPT</a>
+            <a href="menu.html">MENU</a>
+            <a href="stylist.html">STYLIST</a>
+            <a href="gallery.html">CATALOG</a>
+            <a href="access.html">ACCESS</a>
+            <a href="https://beauty.hotpepper.jp/" target="_blank" class="header-btn">RESERVE</a>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="nav-mobile">
+        <a href="index.html">TOP</a>
+        <a href="concept.html">CONCEPT</a>
+        <a href="menu.html">MENU</a>
+        <a href="stylist.html">STYLIST</a>
+        <a href="gallery.html">CATALOG</a>
+        <a href="access.html">ACCESS</a>
+        <a href="https://beauty.hotpepper.jp/" target="_blank">RESERVE</a>
+    </div>
+
+    <!-- Page Hero -->
+    <div class="page-hero"
+        style="background-image: url('https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=1920&fit=crop');">
+        <h1>CATALOG</h1>
+    </div>
+
+    <section class="section">
+
+        <!-- Filter Buttons -->
+        <div class="filter-nav fade-in">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="short">ショート</button>
+            <button class="filter-btn" data-filter="bob">ボブ</button>
+            <button class="filter-btn" data-filter="medium">ミディアム</button>
+            <button class="filter-btn" data-filter="long">ロング</button>
+            <button class="filter-btn" data-filter="mens">メンズ</button>
+            <button class="filter-btn" data-filter="color">カラー</button>
+            <button class="filter-btn" data-filter="perm">パーマ</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid fade-in">
+            <!-- Items -->
+            <!-- 1. Short -->
+            <div class="gallery-item" data-category="short">
+                <img src="assets/images/handsome_short_hair_1770557094531.png" alt="ハンサムショート">
+                <div class="gallery-info">
+                    <span class="style-name">ハンサムショート</span>
+                    <span class="stylist-name">by Misaki Takahashi</span>
+                </div>
+            </div>
+
+            <!-- 2. Bob -->
+            <div class="gallery-item" data-category="bob">
+                <img src="assets/images/blunt_bob_hair_1770557114124.png" alt="切りっぱなしボブ">
+                <div class="gallery-info">
+                    <span class="style-name">切りっぱなしボブ</span>
+                    <span class="stylist-name">by Ren Sato</span>
+                </div>
+            </div>
+
+            <!-- 3. Medium (Perm) -->
+            <div class="gallery-item" data-category="medium perm">
+                <img src="assets/images/medium_perm_hair_1770557134006.png" alt="くびれミディ">
+                <div class="gallery-info">
+                    <span class="style-name">くびれミディ×パーマ</span>
+                    <span class="stylist-name">by Yui Nakamura</span>
+                </div>
+            </div>
+
+            <!-- 4. Long (Color) -->
+            <div class="gallery-item" data-category="long color">
+                <img src="assets/images/long_layered_hair_1770557179130.png" alt="ロングレイヤー">
+                <div class="gallery-info">
+                    <span class="style-name">透明感ロングレイヤー</span>
+                    <span class="stylist-name">by Misaki Takahashi</span>
+                </div>
+            </div>
+
+            <!-- 5. Mens -->
+            <div class="gallery-item" data-category="mens">
+                <img src="assets/images/mens_mash_wolf_hair_1770557194668.png" alt="マッシュウルフ">
+                <div class="gallery-info">
+                    <span class="style-name">スパイラルマッシュ</span>
+                    <span class="stylist-name">by Ren Sato</span>
+                </div>
+            </div>
+
+            <!-- 6. Short (Color) -->
+            <div class="gallery-item" data-category="short color">
+                <img src="assets/images/high_tone_short_hair_1770557214586.png" alt="ハイトーンショート">
+                <div class="gallery-info">
+                    <span class="style-name">ハイトーンショート</span>
+                    <span class="stylist-name">by Misaki Takahashi</span>
+                </div>
+            </div>
+
+            <!-- 7. Bob (Perm) -->
+            <div class="gallery-item" data-category="bob perm">
+                <img src="assets/images/bob_perm_hair_1770557650818.png" alt="パーマボブ">
+                <div class="gallery-info">
+                    <span class="style-name">ニュアンスパーマボブ</span>
+                    <span class="stylist-name">by Yui Nakamura</span>
+                </div>
+            </div>
+
+            <!-- 8. Long -->
+            <div class="gallery-item" data-category="long">
+                <img src="assets/images/straight_long_hair_1770557665634.png" alt="ストレートロング">
+                <div class="gallery-info">
+                    <span class="style-name">艶感ストレートロング</span>
+                    <span class="stylist-name">by Yui Nakamura</span>
+                </div>
+            </div>
+
+            <!-- 9. Medium (Color) -->
+            <div class="gallery-item" data-category="medium color">
+                <img src="assets/images/medium_inner_color_hair_1770557798131.png" alt="インナーカラー">
+                <div class="gallery-info">
+                    <span class="style-name">インナーカラーミディ</span>
+                    <span class="stylist-name">by Ren Sato</span>
+                </div>
+            </div>
+
+            <!-- 10. Mens (Perm) -->
+            <div class="gallery-item" data-category="mens perm">
+                <img src="assets/images/mens_twist_spiral_perm_hair_1770557966699.png" alt="メンズパーマ">
+                <div class="gallery-info">
+                    <span class="style-name">ツイストスパイラル</span>
+                    <span class="stylist-name">by Ren Sato</span>
+                </div>
+            </div>
+
+            <!-- 11. Short -->
+            <div class="gallery-item" data-category="short">
+                <img src="assets/images/round_short_bob_hair_1770558009815.png" alt="マッシュショート">
+                <div class="gallery-info">
+                    <span class="style-name">丸みショートボブ</span>
+                    <span class="stylist-name">by Misaki Takahashi</span>
+                </div>
+            </div>
+
+            <!-- 12. Long (Perm) -->
+            <div class="gallery-item" data-category="long perm">
+                <img src="assets/images/digital_perm_long_hair_1770558025177.png" alt="コテ巻き風パーマ">
+                <div class="gallery-info">
+                    <span class="style-name">コテ巻き風デジタルパーマ</span>
+                    <span class="stylist-name">by Yui Nakamura</span>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 60px;">
+            <p style="margin-bottom: 20px;">気になるスタイルがあればお気軽にご相談ください</p>
+            <a href="https://beauty.hotpepper.jp/" target="_blank" class="btn btn-primary"
+                style="padding: 15px 50px;">このスタイルで予約する</a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">NOIR</div>
+        <div class="footer-info">
+            <p>〒150-0001 東京都渋谷区神宮前4-26-21 NOIRビル2F</p>
+            <p>TEL: 03-6434-1234</p>
+            <p>平日 10:00〜20:00 / 土日祝 9:00〜19:00</p>
+        </div>
+        <div class="footer-sns">
+            <a href="#">Instagram</a>
+            <a href="#">LINE</a>
+            <a href="#">HotPepper</a>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Hair Salon NOIR. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <a href="https://beauty.hotpepper.jp/" target="_blank" class="floating-btn">予約する</a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

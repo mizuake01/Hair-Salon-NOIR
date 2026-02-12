@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONCEPT | Hair Salon NOIR</title>
+    <meta name="description" content="Hair Salon NOIRのコンセプト。一人ひとりのライフスタイルに寄り添い、厳選したオーガニック製品とマンツーマン施術であなたらしさを引き出します。">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Concept Page Specific Styles */
+        .page-hero {
+            height: 60vh;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .page-hero h1 {
+            position: relative;
+            z-index: 1;
+            color: #fff;
+            font-family: var(--font-en);
+            font-size: 4rem;
+            letter-spacing: 0.2em;
+        }
+
+        .owner-message {
+            display: flex;
+            align-items: center;
+            gap: 5%;
+            margin-bottom: 80px;
+        }
+
+        .owner-img {
+            flex: 1;
+        }
+
+        .owner-img img {
+            border-radius: var(--border-radius);
+            width: 100%;
+            height: auto;
+        }
+
+        .owner-text {
+            flex: 1;
+        }
+
+        .points-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .point-item {
+            text-align: center;
+            padding: 30px;
+            background: #fff;
+            border-radius: var(--border-radius);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .point-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .salon-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .salon-gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            /* lightbox-trigger handled by JS */
+        }
+
+        @media (max-width: 768px) {
+            .owner-message {
+                flex-direction: column;
+            }
+
+            .owner-img {
+                margin-bottom: 30px;
+            }
+
+            .points-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .salon-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .page-hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">NOIR</a>
+        </div>
+        <nav class="nav-pc">
+            <a href="concept.html">CONCEPT</a>
+            <a href="menu.html">MENU</a>
+            <a href="stylist.html">STYLIST</a>
+            <a href="gallery.html">CATALOG</a>
+            <a href="access.html">ACCESS</a>
+            <a href="https://beauty.hotpepper.jp/" target="_blank" class="header-btn">RESERVE</a>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="nav-mobile">
+        <a href="index.html">TOP</a>
+        <a href="concept.html">CONCEPT</a>
+        <a href="menu.html">MENU</a>
+        <a href="stylist.html">STYLIST</a>
+        <a href="gallery.html">CATALOG</a>
+        <a href="access.html">ACCESS</a>
+        <a href="https://beauty.hotpepper.jp/" target="_blank">RESERVE</a>
+    </div>
+
+    <!-- Page Hero -->
+    <div class="page-hero" style="background-image: url('assets/images/concept_hero_bg_1770588419578.png');">
+        <h1>CONCEPT</h1>
+    </div>
+
+    <!-- Owner Message -->
+    <section class="section">
+        <div class="owner-message fade-in">
+            <div class="owner-img">
+                <img src="assets/images/owner_misaki_takahashi_1770588433265.png" alt="オーナー写真">
+            </div>
+            <div class="owner-text">
+                <span class="en-title" style="font-size: 2rem;">Philosophy</span>
+                <h3>一人ひとりの<br>ライフスタイルに寄り添う<br>サロンでありたい。</h3>
+                <p style="margin: 20px 0; line-height: 2;">
+                    Hair Salon NOIRは、ただ髪を切るだけの場所ではありません。<br>
+                    忙しい日々を過ごす大人の女性たちが、<br>
+                    自分自身と向き合い、心からリラックスできる場所。<br>
+                    <br>
+                    私たちは、お客様一人ひとりの「美しさ」を引き出し、<br>
+                    明日からの毎日が少しでも輝くようなお手伝いをさせていただきます。<br>
+                    <br>
+                    完全予約制のプライベート空間で、<br>
+                    あなただけの特別な時間をお過ごしください。
+                </p>
+                <div style="font-family: var(--font-en); margin-top: 20px; font-size: 1.2rem;">
+                    Owner Stylist <br>
+                    Misaki Takahashi
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Points -->
+    <section class="section" style="background-color: var(--color-sub);">
+        <div class="section-head fade-in">
+            <span class="en-title">OUR COMMITMENT</span>
+            <span class="ja-subtitle">3つのこだわり</span>
+        </div>
+        <div class="points-grid fade-in">
+            <div class="point-item">
+                <span class="point-icon">🌿</span>
+                <h3>厳選したオーガニック製品</h3>
+                <p>世界基準の認証を取得したオーガニック薬剤を使用。髪と頭皮への負担を最小限に抑え、本来の美しさを守ります。</p>
+            </div>
+            <div class="point-item">
+                <span class="point-icon">✂️</span>
+                <h3>マンツーマン施術</h3>
+                <p>カウンセリングからシャンプー、仕上げまで、一人のスタイリストが責任を持って担当。お客様をお待たせしません。</p>
+            </div>
+            <div class="point-item">
+                <span class="point-icon">🪴</span>
+                <h3>くつろぎの空間</h3>
+                <p>半個室のセット面とフルフラットのシャンプー台。周りを気にせず、ゆったりとした時間をお過ごしいただけます。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section">
+        <div class="section-head fade-in">
+            <span class="en-title">GALLERY</span>
+            <span class="ja-subtitle">サロンの雰囲気</span>
+        </div>
+        <div class="salon-gallery fade-in">
+            <img src="assets/images/salon_reception_desk_1770588448586.png" alt="受付" class="lightbox-trigger">
+            <img src="assets/images/salon_styling_area_1770588463968.png" alt="施術スペース" class="lightbox-trigger">
+            <img src="assets/images/salon_shampoo_station_1770588494746.png" alt="シャンプー台" class="lightbox-trigger">
+            <img src="assets/images/salon_waiting_lounge_1770588509723.png" alt="待合スペース" class="lightbox-trigger">
+            <img src="assets/images/salon_products_display_1770588524054.png" alt="ディスプレイ" class="lightbox-trigger">
+            <img src="assets/images/salon_exterior_facade_1770588538173.png" alt="外観" class="lightbox-trigger">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">NOIR</div>
+        <div class="footer-info">
+            <p>〒150-0001 東京都渋谷区神宮前4-26-21 NOIRビル2F</p>
+            <p>TEL: 03-6434-1234</p>
+            <p>平日 10:00〜20:00 / 土日祝 9:00〜19:00</p>
+        </div>
+        <div class="footer-sns">
+            <a href="#">Instagram</a>
+            <a href="#">LINE</a>
+            <a href="#">HotPepper</a>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Hair Salon NOIR. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <a href="https://beauty.hotpepper.jp/" target="_blank" class="floating-btn">予約する</a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
